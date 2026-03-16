@@ -1,16 +1,15 @@
 {
-    "name": "openpencil",
+    "name": "@iflow-mcp/zseven-w-openpencil",
     "version": "0.4.0",
     "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
     "author": {
         "name": "ZSeven-W",
         "email": "xkayshen@gmail.com"
     },
-    "private": true,
     "type": "module",
     "main": "electron-dist/main.cjs",
     "bin": {
-        "openpencil-mcp": "dist/mcp-server.cjs"
+        "iflow-mcp_zseven-w-openpencil": "dist/mcp-server.cjs"
     },
     "scripts": {
         "dev": "bun --bun vite dev --port 3000",
